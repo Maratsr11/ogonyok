@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Огонёк — лента историй</title>
+<meta name="description" content="Зимняя лента просьб и добрых дел. Расскажите свою историю, оставьте ссылку и поддержите других.">
+<meta name="theme-color" content="#172d40"><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script>
+</head><body>
+<header><div class="wrap head"><a class="brand" href="/" aria-label="Огонёк, главная"><img src="/favicon.svg" alt="">Огонёк</a>
+<nav aria-label="Основная навигация"><a class="nav-active" href="#feed">Лента историй</a><button data-action="rules">О проекте</button></nav>
+<div class="account-tools"><button id="mod-btn" class="outline" hidden data-action="moderate">Модерация</button><button class="login-btn" id="account-btn" data-action="account"><i data-icon="telegram"></i><span>Войти через Telegram</span></button></div></div></header>
+<main class="wrap">
+<section class="hero"><div class="hero-inner"><div class="season"><i data-icon="snow"></i>Зимнее сообщество</div>
+<h1>У каждой истории<br><em>есть свой огонёк</em></h1>
+<p>Делитесь просьбами, оставляйте ссылки и поддерживайте<br class="desktop-br"> истории, которые хочется услышать.</p>
+<button class="primary" data-action="story"><i data-icon="plus"></i>Рассказать историю</button></div></section>
+<div class="layout"><section id="feed" aria-labelledby="feed-title">
+<div class="feed-heading"><div class="heading-group"><h2 id="feed-title">Лента историй</h2><span id="count" aria-label="Количество историй">0</span></div>
+<div class="sort" aria-label="Сортировка"><button id="new" class="selected" aria-pressed="true"><i data-icon="clock"></i>Новые</button><button id="top" aria-pressed="false"><i data-icon="trend"></i>Топ</button></div></div>
+<div id="stories" aria-live="polite"></div><button id="more" class="more" hidden>Показать ещё <i data-icon="down"></i></button>
+</section>
+<aside><section class="guide"><div class="guide-head"><span class="guide-spark">✧</span><h2>Как это работает</h2></div>
+<div class="step"><div class="step-icon"><i data-icon="telegram"></i></div><div><h3>Войдите через Telegram</h3><p>Один Telegram-аккаунт — одна история со ссылкой.</p></div></div>
+<div class="step"><div class="step-icon"><i data-icon="pen"></i></div><div><h3>Поделитесь историей</h3><p>Добавьте просьбу и ссылку. История сразу появится в ленте.</p></div></div>
+<div class="step"><div class="step-icon"><i data-icon="trend"></i></div><div><h3>Следите за поддержкой</h3><p>В разделе «Моя история» видны лайки и место в топе.</p></div></div>
+<button class="rules-link" data-action="rules">Правила сообщества <i data-icon="arrow"></i></button></section>
+<section class="themes"><h2>Темы историй</h2><div id="theme-list"></div></section></aside></div>
+</main><footer><div class="wrap foot"><a class="brand" href="/"><img src="/favicon.svg" alt="">Огонёк</a><button data-action="rules">О проекте и правила</button></div></footer>
+<dialog id="modal"><div class="modal-head"><h2 id="modal-title"></h2><button class="close" id="close" aria-label="Закрыть"><i data-icon="x"></i></button></div><div id="modal-body"></div></dialog>
+<div class="toast" id="toast" role="status" hidden></div></body></html>
